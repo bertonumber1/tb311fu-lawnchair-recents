@@ -242,7 +242,14 @@ build-zip.sh                Builds lawnchair-recents-tb311fu.zip
 ```
 
 ## Credits & licence
+
+### 🙏 All credit to the QuickSwitch authors
+**All credit for this work goes to the authors of [QuickSwitch](https://github.com/skittles9823/QuickSwitch): [skittles9823](https://github.com/skittles9823), [paphonb](https://github.com/paphonb) and the Lawnchair team.** Their work is the drive behind this project. QuickSwitch worked out how to make a third-party launcher the system Recents provider: the framework overlay, systemizing the launcher, and the privapp-permission allowlist. This repo only adapts their approach to Android 16 / ZUI 17.5 and adds one Lawnchair patch on top. Their tools (`aapt2`, `zipsigner`) built the overlay used here.
+
+**Special thanks to the [DroidRooter blog](https://www.droidrooter.com/blog/quickswitch-magisk-module)** for its QuickSwitch Magisk module write-up, which helped point the way.
+
+### Also built on
 - **[Lawnchair](https://github.com/LawnchairLauncher/lawnchair)** (GPL-3.0). The patched APK here is a modified Lawnchair build. Its complete source is upstream (branch `16-dev`), and the only change is `patch/FeatureFlags.smali.diff`.
-- **[QuickSwitch](https://github.com/skittles9823/QuickSwitch)**: overlay approach; its arm64 `aapt2` and `zipsigner` built the RRO.
+- **[QuickSwitch](https://github.com/skittles9823/QuickSwitch)**: the original method (see above).
 - **[Magisk](https://github.com/topjohnwu/Magisk)**, **[mtkclient](https://github.com/bkerler/mtkclient)**, **[Apktool](https://github.com/iBotPeaches/Apktool)**, **[uber-apk-signer](https://github.com/patrickfav/uber-apk-signer)**.
 - This repo: GPL-3.0 (see `LICENSE`).

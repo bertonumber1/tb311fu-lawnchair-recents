@@ -1,0 +1,11 @@
+--- a/smali/com/android/launcher3/config/FeatureFlags.smali
++++ b/smali/com/android/launcher3/config/FeatureFlags.smali
+@@ -258,6 +258,8 @@
+ 
+     .line 99
+     :goto_0
++    const/4 v1, 0x0
++
+     sput-boolean v1, Lcom/android/launcher3/config/FeatureFlags;->ENABLE_TASKBAR_NAVBAR_UNIFICATION:Z
+ 
+     .line 100

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="app.lawnchair.recents.overlay">
+    <overlay android:priority="9999" android:targetPackage="android" android:isStatic="true" />
+    <application android:label="Lawnchair Recents Overlay" android:hasCode="false" android:extractNativeLibs="false" />
+</manifest>

@@ -1,0 +1,6 @@
+id=lawnchair_recents
+name=Lawnchair Recents Provider (TB311FU / ZUI 17.5)
+version=v1.0
+versionCode=1
+author=bertonumber1
+description=Makes a patched Lawnchair 16 nightly the system Recents (Quickstep) provider with ZUI's own 3-button nav bar. Static framework RRO + systemized Lawnchair.
